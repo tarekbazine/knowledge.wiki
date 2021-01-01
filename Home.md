@@ -87,4 +87,6 @@ https://try.github.io
 
 git checkout [newbranch]
 
- 
+- Architecture
+  - micro frontend 
+https://medium.com/@lucamezzalira/i-dont-understand-micro-frontends-88f7304799a9
